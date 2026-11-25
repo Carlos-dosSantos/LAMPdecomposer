@@ -970,7 +970,7 @@ def main():
               [[s.get(c, "") for c, _ in cols] for s in rows])
     print(f"\nSummary ({len(rows)} samples): {out_dir / 'summary.tsv'}")
     if any(s["status"] == "ok" and s["reads_raw"] == "" for s in rows):
-        print("NOTE: raw read counts are missing for samples decomposed before this version; "
+        print("NOTE: raw read counts are missing for some samples (no raw_reads.txt); "
               "give those files in --input again to fill them in (the decomposition is reused).")
     if failed:
         sys.exit(f"{failed} file(s) failed.")
