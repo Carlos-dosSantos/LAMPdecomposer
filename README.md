@@ -28,7 +28,7 @@ You need Python 3.9 or newer, plus git, make and a C++ compiler with OpenMP
 (StringDecomposer is built from source).
 
 ```bash
-git clone https://github.com/<your-username>/LAMPdecomposer.git
+git clone https://github.com/Carlos-dosSantos/LAMPdecomposer.git
 cd LAMPdecomposer
 python3 -m venv lampdecomposer-env
 source lampdecomposer-env/bin/activate
