@@ -61,7 +61,7 @@ try:
 except ImportError:
     sys.exit("ERROR: openpyxl is needed: pip install openpyxl")
 
-__version__ = "2.3.0"
+__version__ = "1.0.0"
 
 FORM = re.compile(r"(\S+) \((\d+)\)")
 BAD_TAB = re.compile(r"[\[\]:*?/\\']")
