@@ -1,4 +1,4 @@
-# LAMPdecomposer
+# LAMPdecomposer (version 1.0.0)
 
 LAMPdecomposer works out which amplicon structures are in your LAMP nanopore reads.
 From your primers and target it builds a set of monomers and a library of expected
@@ -343,8 +343,6 @@ python LampLibrarySizes.py results --library 30 --library 48 --library results/b
   named after its primers file. The Excel scripts read all of them.
 - **If a file fails,** the others still run. The reason is in `summary.tsv`, and
   StringDecomposer's messages are saved in `stringdecomposer_console.log` in that file's folder.
-- **Samples from older versions** have no `raw_reads.txt`, so their raw read count is blank in
-  `summary.tsv`. Give those files in `--input` again to fill it in; the decomposition is reused.
 
 ## Troubleshooting
 
@@ -368,4 +366,9 @@ Yugovich O., Sturrock S., Cave V., Harbison S. A. (2025) LAMPSEQ: Colorimetric L
 nanopore sequencing for rapid species identification in the illegal wildlife trade.
 *Forensic Science International: Genetics*, 103412.
 
-See `LICENSE` for the terms of use.
+LAMPdecomposer is free software: you can use, copy, modify and share it under the terms of
+the GNU General Public License, version 3 or (at your option) any later version, the same
+licence as LAMPSEQ. It comes with **no warranty**. The full text is in [`LICENSE`](LICENSE).
+
+StringDecomposer is a separate program, installed by `requirements.txt`, with its own licence
+(GNU GPL version 2).
