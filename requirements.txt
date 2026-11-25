@@ -1,0 +1,29 @@
+# LAMPdecomposer
+# --------------
+# LAMPdecomposer.py and SNPdetector.py need Python >= 3.9 and only the standard library.
+# openpyxl is for LampPrevalence.py, LampTrainLibrary.py and LampLibrarySizes.py
+# (they write Excel workbooks).
+# The other packages are for StringDecomposer v1.1.2 (https://github.com/ablab/stringdecomposer),
+# which LAMPdecomposer calls as the 'stringdecomposer' command.
+#
+# Install (preferably in a fresh environment):
+#     python -m venv lampdecomposer-env && source lampdecomposer-env/bin/activate
+#     pip install -r requirements.txt
+#
+# The last line builds StringDecomposer from source, which needs git, make and a
+# C++ compiler with OpenMP:
+#     Linux : g++ (e.g. apt install build-essential)
+#     macOS : Apple clang has no OpenMP; install GCC (brew install gcc) and run
+#             CXX=g++-14 pip install -r requirements.txt   (use your GCC version)
+#
+# Linux alternative to the pip build:
+#     conda create -n lampdecomposer -c conda-forge -c bioconda stringdecomposer=1.1.2 openpyxl
+#
+# Check the install with:  stringdecomposer --help
+
+openpyxl
+biopython
+pandas
+edlib
+setuptools
+stringdecomposer @ git+https://github.com/ablab/stringdecomposer.git@v1.1.2
