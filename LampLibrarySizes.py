@@ -74,7 +74,7 @@ try:
 except ImportError:
     sys.exit("ERROR: openpyxl is needed: pip install openpyxl")
 
-__version__ = "1.1.0"
+__version__ = "1.0.0"
 HERE = Path(__file__).resolve().parent
 BAD_TAB = re.compile(r"[\[\]:*?/\\']")
 SITE_LINE = re.compile(r"^(\S+)\s+(\S+)\s+\d+-\d+\s+\d+\s*$")
@@ -439,8 +439,8 @@ def samples_sheet(wb, sets, args):
     notes(ws, r + 1, "Samples in each primer-set folder", [
         f"Positive: at least {args.threshold:g}% of the primer set's own predicted sequences "
         "(library.tsv) have one or more reads.",
-        "Reads in the raw file: from raw_reads.txt (blank if LAMPdecomposer was older than "
-        "1.0 with raw counts; give the file in --input again to fill it in)."])
+        "Reads in the raw file: from raw_reads.txt (blank if that file is missing; give the "
+        "file in LAMPdecomposer's --input again to fill it in)."])
     for c, w in zip(range(1, 10), (12, 18, 9, 13, 12, 12, 13, 13, 70)):
         ws.column_dimensions[L(c)].width = w
 
