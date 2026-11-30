@@ -2,7 +2,7 @@
 
 | File | What it is | Source |
 | --- | --- | --- |
-| `ELE_primers.fasta` | LAMP primers for elephant (ELE) | Yugovich et al. 2025 (see below) |
+| `ELE_primers.fasta` | LAMP primers for elephant (ELE) | Yugovich et al. 2026 (see below) |
 | `ELE_target.fasta` | *Elephas maximus* mitochondrial genome | NCBI RefSeq [NC_005129.2](https://www.ncbi.nlm.nih.gov/nuccore/NC_005129.2) |
 | `reads/barcode01.fastq` | ELE primers, elephant DNA (1 ng): positive | LAMPSEQ test data, downloaded by `get_example_data.sh` |
 | `reads/barcode07.fastq` | ELE primers, no DNA: negative control | LAMPSEQ test data, downloaded by `get_example_data.sh` |
